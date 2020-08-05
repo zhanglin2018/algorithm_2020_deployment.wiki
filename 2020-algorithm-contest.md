@@ -10,5 +10,6 @@ Sample Input 1: 输入: 8 // 数据大小 1,1 // Point 坐标(x,y) 1,3 2,1 2,2 2
 
 输出: 5 // 数据大小 1,1;2,1 // Point1 坐标(x1,y1);Point2 坐标(x2,y2) 2,2;3,2 1,3;2,3 3,3 2,4
 
+![](![](file:///C:/Users/lin.zhang/Desktop/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20200805140411.png))
 
 
